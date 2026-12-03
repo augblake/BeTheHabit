@@ -128,7 +128,6 @@ before the first public App Store release.
 
 - [Support](https://augblake.github.io/BeTheHabit-support/support.html)
 - [Privacy policy](https://augblake.github.io/BeTheHabit-support/privacy.html)
-- Email: bryce7cs@gmail.com
 
 ## Contributing
 
